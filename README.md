@@ -42,6 +42,9 @@ A React-based customer management dashboard that allows users to view, search, a
 * Customer editing & deletion
 * Backend integration with Node.js & Express
 
+## 📸 Preview
+
+![Dashboard Preview](./dashboard-preview.png)
 ---
 
 Developed by Nadia Ruiz
