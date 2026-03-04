@@ -1,5 +1,6 @@
 # Customer Management Dashboard
 
+Built to practice modern frontend development principles, focusing on clean architecture and API-driven interfaces.
 A React-based customer management dashboard that allows users to view, search, and manage customer data through a clean and responsive interface.
 
 ## 🚀 Features
@@ -42,7 +43,7 @@ A React-based customer management dashboard that allows users to view, search, a
 * Customer editing & deletion
 * Backend integration with Node.js & Express
 
-## 📸 Preview
+## 📸 Application Preview
 
 ![Dashboard Preview](./dashboard-preview.png)
 ---
